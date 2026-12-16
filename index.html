@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1f3a">
+<title>EasyPos Pro — Punto de venta para boticas</title>
+<meta name="description" content="Punto de venta para boticas en Perú: caja, lotes, vencimientos y Kardex. Prueba la demo en esta página. Precio del sistema: S/ 450.">
+<meta property="og:title" content="EasyPos Pro | Tu botica, en orden">
+<meta property="og:description" content="Caja, lotes, vencimientos y Kardex para boticas. Prueba la demo en la página.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.5 4.1 1.6 5.9L.2 24l6.5-1.7a11.9 11.9 0 0 0 5.4 1.3h.1C18.7 23.6 24 18.3 24 11.8c0-3.1-1.2-6.1-3.5-8.3ZM12.1 21.6a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 1 1 8.4 4.7Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.4.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.1-.2-.5-.5-.4-.6-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.2.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.2a1 1 0 0 0 1 .8h8.4a1 1 0 0 0 1-.8L19 8H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+<symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5M16 5.5a3 3 0 0 1 0 5.5M18.5 14.8c1.5.7 2.3 2.4 2.5 4.2"/></symbol>
+<symbol id="i-buy" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 15V3M8 7l4-4 4 4"/></symbol>
+<symbol id="i-temp" viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 20v-7M11 20V5M16 20v-10"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-sede" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></symbol>
+</svg>
+<a class="skip" href="#demo">Ir a la demo</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#inicio" aria-label="EasyPos Pro, inicio"><img src="assets/logo-icon.png" alt="">EasyPos <b>Pro</b></a>
+<button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+<nav aria-label="Principal">
+<a href="#demo">Demo</a><a href="#sistema">Sistema</a><a href="#funciones">Más funciones</a><a href="#digemid">DIGEMID</a><a href="#precio">Precio</a><a href="#faq">Preguntas</a>
+<a class="btn btn-wa btn-sm js-wa" href="#contacto"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+</nav></div></header>
+
+<main>
+<section class="hero wrap" id="inicio">
+<div class="fx" aria-hidden="true">
+<span style="--x:42%;--y:-3%;--z:1.3;--r:-30deg"><b class="cap"></b></span>
+<span style="--x:95%;--y:-4%;--z:.8;--r:0deg"><b class="cross"></b></span>
+<span style="--x:3%;--y:97%;--z:1.1;--r:25deg"><b class="cap"></b></span>
+<span style="--x:44%;--y:96%;--z:.9;--r:0deg"><b class="tab"></b></span>
+<span style="--x:96%;--y:97%;--z:1.2;--r:0deg"><b class="cross"></b></span>
+</div>
+<div class="hero-copy">
+<p class="badge"><i></i>Punto de venta para Windows</p>
+<h1>Tu botica en orden, desde la primera venta.</h1>
+<p class="lead">Caja, lotes, vencimientos y Kardex en un solo sistema. Pruébalo ahora: agrega productos y cobra una venta de ejemplo.</p>
+<div class="actions">
+<a class="btn btn-wa js-wa" href="#contacto"><svg aria-hidden="true"><use href="#i-wa"/></svg>Hablar por WhatsApp</a>
+<a class="btn btn-line" href="#precio">Ver precio</a>
+</div>
+<ul class="checks"><li>Cobra en efectivo, Yape/Plin o tarjeta con F5, F6 y F7</li><li>Lotes, vencimientos y venta por fracción</li><li>Kardex con PIN y trazabilidad de cada ajuste</li></ul>
+</div>
+
+<div class="demo" id="demo" aria-label="Demo interactiva de EasyPos Pro">
+<div class="demo-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><b>EasyPos Pro</b><span class="pill">Demo con datos de ejemplo</span><button class="link" type="button" data-reset>Reiniciar</button></div>
+<div class="tabs" role="tablist">
+<button role="tab" type="button" data-tab="caja" aria-selected="true">Caja</button>
+<button role="tab" type="button" data-tab="inventario" aria-selected="false">Inventario</button>
+<button role="tab" type="button" data-tab="kardex" aria-selected="false">Kardex</button>
+</div>
+<label class="search"><span class="sr">Buscar producto</span><input id="q" type="search" placeholder="Buscar por nombre, componente, laboratorio o código" autocomplete="off"></label>
+<div id="pane" class="pane" role="tabpanel" aria-live="polite"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="sistema" class="sys"><div class="sys-stick"><div class="wrap sys-in">
+<div class="sys-copy"><h2>Mira cómo se conectan caja, lotes, Kardex y sedes.</h2><p class="lead">Desplázate: cada capa es una parte real de EasyPos Pro.</p>
+<ol class="sys-list" id="sysList">
+<li class="on"><svg class="si" aria-hidden="true"><use href="#i-cart"/></svg><b>Caja</b>Escanea o busca, y cobra con F5 (efectivo), F6 (Yape o Plin) o F7 (tarjeta). El ticket sale con QR.</li>
+<li><svg class="si" aria-hidden="true"><use href="#i-box"/></svg><b>Inventario por lote</b>Vencimientos, múltiplo por caja y venta fraccionada: el saldo se muestra en cajas y fracciones (1f2).</li>
+<li><svg class="si" aria-hidden="true"><use href="#i-list"/></svg><b>Kardex</b>Cada movimiento con saldo, lote y documento. Los ajustes de conteo piden el PIN del administrador.</li>
+<li><svg class="si" aria-hidden="true"><use href="#i-sede"/></svg><b>Sedes</b>Cada sucursal exporta su cierre diario; la sede central importa hasta 30 a la vez y revisa el stock por sede.</li>
+</ol></div>
+<div class="stage" aria-hidden="true"><div class="cube" id="cube">
+<div class="layer" style="--i:0"><p><b>Sedes</b><em>30 cierres</em></p><i></i><i></i><i></i></div>
+<div class="layer" style="--i:1"><p><b>Kardex</b><em>PIN</em></p><i></i><i></i><i></i></div>
+<div class="layer" style="--i:2"><p><b>Inventario</b><em>1f2</em></p><i></i><i></i><i></i></div>
+<div class="layer" style="--i:3"><p><b>Caja</b><em>S/ 4.40</em></p><i></i><i></i><i></i></div>
+</div></div></div></div></section>
+<section id="funciones"><div class="wrap">
+<div class="sec-head"><h2>Y todo lo demás que una botica necesita.</h2><p class="lead">Lo que usas en el día a día, sin depender de hojas de cálculo.</p></div>
+<div class="grid2 grid3">
+<article class="card fx3"><span class="ico"><svg aria-hidden="true"><use href="#i-buy"/></svg></span><h3>Compras con lotes y cuotas</h3><p>Factura, compra libre o guía de remisión. Registra lote y vencimiento, programa cuotas y calcula el precio de venta según tu margen.</p><div class="mv"><span class="tg2">Factura</span><span class="tg2">Lote</span><span class="tg2">Cuota 1 de 3</span><b class="bar"><i></i></b></div></article>
+<article class="card fx3"><span class="ico"><svg aria-hidden="true"><use href="#i-out"/></svg></span><h3>Salidas con trazabilidad</h3><p>Reconstrucción, canje, transferencia a sucursal o envío a boticas aliadas, con lote y PIN. Los canjes se descargan en Excel.</p><div class="mv trk"><span class="tg2">Central</span><s></s><span class="tg2">Sucursal</span></div></article>
+<article class="card fx3"><span class="ico"><svg aria-hidden="true"><use href="#i-temp"/></svg></span><h3>Registro de temperaturas</h3><p>Sensores y lecturas de mañana, tarde y noche con PIN, recordatorios en tus horarios y PDF A4 del período.</p><div class="mv thm"><span class="tg2"><i></i>Mañana</span><span class="tg2"><i></i>Tarde</span><span class="tg2"><i></i>Noche</span></div></article>
+<article class="card fx3"><span class="ico"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><h3>Análisis del negocio</h3><p>Ventas netas, tendencia diaria, medios de pago, más vendidos y alertas de inventario a 7, 30 o 90 días.</p><div class="mv cht" aria-hidden="true"><i style="--h:38%;--k:0"></i><i style="--h:55%;--k:1"></i><i style="--h:46%;--k:2"></i><i style="--h:70%;--k:3"></i><i style="--h:62%;--k:4"></i><i style="--h:86%;--k:5"></i><i style="--h:100%;--k:6"></i></div></article>
+<article class="card fx3"><span class="ico"><svg aria-hidden="true"><use href="#i-print"/></svg></span><h3>Impresoras y tickets</h3><p>Ticketeras ESC/POS de 48, 58 y 80 mm, o PDF en rollo y hojas A5 a A0. Cada ticket lleva un QR verificable.</p><div class="mv prt"><div class="paper" aria-hidden="true"><i></i><i></i><i></i></div><span class="tg2">58 mm</span><span class="tg2">80 mm</span><span class="tg2">PDF</span></div></article>
+<article class="card fx3"><span class="ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Tus datos, en tu equipo</h3><p>Base local en tu PC, roles de administrador y cajero, PIN protegidos y copia de seguridad descargable.</p><div class="mv"><span class="tg2">Administrador</span><span class="tg2">Cajero</span><span class="tg2">Copia de seguridad</span></div></article>
+</div></div></section>
+
+<section id="digemid"><div class="wrap dg">
+<div class="dg-copy">
+<h2>Prepara tus reportes para el Observatorio DIGEMID.</h2>
+<p class="lead">EasyPos Pro te ayuda a organizar la información de tus productos y precios para facilitar el reporte al Observatorio Peruano de Productos Farmacéuticos (OPPF).</p>
+<p class="note">EasyPos Pro es una herramienta de apoyo. El envío se realiza en el portal oficial con las credenciales del establecimiento; la botica es responsable de revisar y declarar datos correctos y vigentes.</p>
+<a class="btn btn-line" href="https://observatorio.digemid.minsa.gob.pe/" target="_blank" rel="noopener">Ir al Observatorio DIGEMID</a>
+</div>
+<ol class="steps">
+<li><b>Registra cada producto</b>Código y registro sanitario DIGEMID, costo de caja y margen.</li>
+<li><b>Genera el CSV mensual</b>Con CodEstab, CodProd, Precio 1 y Precio 2, para productos con código DIGEMID y stock.</li>
+<li><b>Revisa antes de enviar</b>Verifica productos y precios. Tu código de establecimiento se configura en Ajustes.</li>
+<li><b>Envía desde tu cuenta autorizada</b>Tú declaras en el portal oficial con tus credenciales.</li>
+</ol>
+</div></section>
+
+<section id="precio"><div class="wrap price">
+<div class="dg-copy"><h2>Empieza a ordenar tu operación.</h2><p class="lead">Conoce EasyPos Pro y revisa si se ajusta al trabajo de tu botica. Escríbenos para conversar sobre la instalación y tus necesidades.</p></div>
+<div class="ticket tk-price"><b>EASYPOS PRO · SISTEMA</b>
+<div class="row"><span>Punto de venta para Windows</span><span>✓</span></div>
+<div class="row"><span>Inventario por lotes y Kardex</span><span>✓</span></div>
+<div class="row"><span>Compras, caja y reportes</span><span>✓</span></div>
+<div class="row line"><span>PRECIO</span><b class="total">S/ 450</b></div>
+<a class="btn btn-wa js-wa" href="#contacto"><svg aria-hidden="true"><use href="#i-wa"/></svg>Consultar por WhatsApp</a>
+<p class="fine">Sin compromiso. Cuéntanos sobre tu botica.</p></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+<div class="faq">
+<details><summary>¿Qué necesito para usarlo?</summary><p>EasyPos Pro es un punto de venta de escritorio para Windows. Escríbenos y conversamos sobre la instalación según tu botica.</p></details>
+<details><summary>¿La demo guarda mis datos?</summary><p>No. Las ventas de la demo solo cambian datos de ejemplo en tu navegador y vuelven al inicio al recargar la página.</p></details>
+<details><summary>¿EasyPos Pro envía mis precios a DIGEMID?</summary><p>No. Te ayuda a organizar y preparar la información. El envío lo haces tú en el portal oficial con las credenciales de tu establecimiento.</p></details>
+<details><summary>¿Emite boletas o facturas electrónicas de SUNAT?</summary><p>No. Los tickets y comprobantes de EasyPos Pro son documentos internos; no son boletas ni facturas electrónicas de SUNAT.</p></details>
+<details><summary>¿Funciona con varias sedes?</summary><p>Sí: una sede central y sucursales. Cada sucursal exporta su cierre diario y la central lo importa; el stock llega por archivo de transferencia. La sincronización automática por VPN aún no está disponible.</p></details>
+<details><summary>¿Qué impresoras admite?</summary><p>Ticketeras ESC/POS compatibles, según el modelo y su controlador, o impresión en PDF. Te ayudamos a elegir el perfil de papel en la instalación.</p></details>
+<details><summary>¿Dónde se guardan mis datos?</summary><p>En una base local de tu equipo, con copia de seguridad descargable desde Ajustes. Necesitas internet al instalar solo si Windows no tiene Microsoft Edge WebView2.</p></details>
+</div></div></section>
+
+<section class="close" id="contacto"><div class="wrap close-in">
+<div><h2>Cuéntanos de tu botica y te respondemos por WhatsApp.</h2><p class="lead">Elige tus datos y armamos el mensaje por ti. No se envía nada hasta que lo mandes en WhatsApp.</p></div>
+<form class="qf" id="qf" onsubmit="return false">
+<label>Nombre de tu botica<input id="qn" autocomplete="organization" placeholder="Ej.: Botica Salud"></label>
+<fieldset><legend>¿Cuántas sedes tienes?</legend><div class="chips" data-k="sedes"><button type="button" class="chip" aria-pressed="true">1 sede</button><button type="button" class="chip" aria-pressed="false">2 a 3 sedes</button><button type="button" class="chip" aria-pressed="false">4 o más</button></div></fieldset>
+<fieldset><legend>¿Cómo imprimes tus tickets?</legend><div class="chips" data-k="print"><button type="button" class="chip" aria-pressed="true">Ticketera</button><button type="button" class="chip" aria-pressed="false">Solo PDF</button><button type="button" class="chip" aria-pressed="false">Aún no lo sé</button></div></fieldset>
+<a class="btn btn-wa" id="qgo" href="#contacto" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar consulta por WhatsApp</a>
+</form></div></section>
+</main>
+
+<footer><div class="wrap foot">
+<a class="brand" href="#inicio"><img src="assets/logo-icon.png" alt="">EasyPos <b>Pro</b></a>
+<span>© <span id="y"></span> EasyPos Pro · Diseñado para boticas en Perú · Precio en soles</span>
+</div></footer>
+<a class="fab btn btn-wa js-wa" href="#contacto" aria-label="Contactar por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
